@@ -2,6 +2,17 @@
 
 **Microsoft Excel 365 | Power Query | PivotTables | PivotCharts | Interactive Slicers**
 
+## Project Preview
+
+### Sales Performance Dashboard
+<img width="1920" height="1080" alt="DASHBOARD" src="https://github.com/user-attachments/assets/6843e3e2-72f4-4497-8a08-c57ec19a78bd" />
+
+### PivotTable and Interactive Analysis
+<img width="1920" height="1080" alt="PIVOT_ANALYSIS" src="https://github.com/user-attachments/assets/4e9460a9-96c6-4d79-96ab-316d45102690" />
+
+### Business KPI Calculations
+<img width="1920" height="1080" alt="CALCULATIONS" src="https://github.com/user-attachments/assets/d7a7ca3f-71e2-4812-857a-0b840465f9d5" />
+
 ## Project Overview
 
 This project demonstrates an end-to-end retail sales reporting and analysis workflow using Microsoft Excel 365.
